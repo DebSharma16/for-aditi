@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Aditi ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    font-family:"Segoe UI",Arial,sans-serif;
+    color:white;
+
+    background:
+        radial-gradient(circle at 10% 10%,rgba(255,40,160,.25),transparent 30%),
+        radial-gradient(circle at 90% 90%,rgba(100,50,255,.25),transparent 30%),
+        linear-gradient(135deg,#08030d,#19091f,#07030c);
+}
+
+/* =========================
+   STARS
+========================= */
+
+#stars{
+    position:fixed;
+    inset:0;
+    z-index:-2;
+    pointer-events:none;
+}
+
+.star{
+    position:absolute;
+    width:3px;
+    height:3px;
+    border-radius:50%;
+    background:white;
+    opacity:.6;
+    animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+    from{
+        opacity:.15;
+        transform:scale(.5);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1.5);
+    }
+}
+
+/* =========================
+   GLOW
+========================= */
+
+.orb{
+    position:fixed;
+    border-radius:50%;
+    filter:blur(80px);
+    pointer-events:none;
+    z-index:-1;
+}
+
+.orb1{
+    width:250px;
+    height:250px;
+    background:#ff1493;
+    top:5%;
+    left:-100px;
+    opacity:.16;
+}
+
+.orb2{
+    width:300px;
+    height:300px;
+    background:#743cff;
+    right:-120px;
+    bottom:5%;
+    opacity:.16;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav{
+    position:fixed;
+    top:18px;
+    left:50%;
+    transform:translateX(-50%);
+
+    width:min(700px,90%);
+
+    padding:13px 20px;
+
+    display:flex;
+    justify-content:center;
+    gap:28px;
+
+    background:rgba(20,10,25,.7);
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:50px;
+
+    z-index:100;
+}
+
+nav a{
+    color:#ead8e8;
+    text-decoration:none;
+    font-size:14px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff78bf;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:100px 20px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    text-align:center;
+    max-width:900px;
+}
+
+.big-heart{
+    font-size:78px;
+
+    animation:heartbeat 1.4s infinite;
+
+    filter:
+        drop-shadow(0 0 10px #ff238e)
+        drop-shadow(0 0 30px #ff238e);
+}
+
+@keyframes heartbeat{
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.18);
+    }
+}
+
+.hero h1{
+    margin-top:15px;
+
+    font-size:clamp(60px,11vw,125px);
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff3d9d,
+            white,
+            #ff83c6,
+            white
+        );
+
+    background-size:300%;
+
+    -webkit-background-clip:text;
+    background-clip:text;
+
+    color:transparent;
+
+    animation:shine 5s linear infinite;
+}
+
+@keyframes shine{
+    to{
+        background-position:300%;
+    }
+}
+
+.hero-sub{
+    margin-top:10px;
+    color:#d3bfd0;
+    font-size:17px;
+}
+
+#typing{
+    min-height:30px;
+    margin-top:28px;
+    color:#ff9bd0;
+    font-size:20px;
+}
+
+.scroll{
+    margin-top:45px;
+    color:#766676;
+    font-size:13px;
+    animation:updown 1.5s infinite;
+}
+
+@keyframes updown{
+    50%{
+        transform:translateY(8px);
+    }
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+    width:min(850px,95%);
+
+    padding:50px 35px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.065);
+
+    border:1px solid rgba(255,255,255,.13);
+
+    border-radius:30px;
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+        0 30px 80px rgba(0,0,0,.4),
+        0 0 60px rgba(255,40,160,.08);
+}
+
+.card h2{
+    color:#ff8dca;
+    font-size:32px;
+    margin-bottom:25px;
+}
+
+.card p{
+    color:#e6d6e3;
+    line-height:1.9;
+    font-size:18px;
+}
+
+.pink{
+    color:#ff9fd2;
+    font-weight:bold;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+button{
+    border:none;
+
+    padding:15px 32px;
+
+    margin-top:30px;
+
+    border-radius:50px;
+
+    color:white;
+
+    background:
+        linear-gradient(
+            45deg,
+            #ff268f,
+            #873cff
+        );
+
+    font-size:16px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 10px 30px rgba(255,30,150,.25);
+
+    transition:.3s;
+}
+
+button:hover{
+    transform:
+        translateY(-4px)
+        scale(1.05);
+
+    box-shadow:
+        0 15px 45px rgba(255,30,150,.45);
+}
+
+/* =========================
+   SURPRISE
+========================= */
+
+#surprise{
+    display:none;
+
+    margin-top:30px;
+
+    padding:30px;
+
+    border-radius:22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,40,150,.12),
+            rgba(100,50,255,.12)
+        );
+
+    border:1px solid rgba(255,255,255,.1);
+
+    animation:popup .7s ease;
+}
+
+@keyframes popup{
+    from{
+        opacity:0;
+        transform:scale(.75);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+/* =========================
+   ANGRY MODE
+========================= */
+
+.angry-emoji{
+    font-size:82px;
+
+    animation:shake 1.2s infinite;
+}
+
+@keyframes shake{
+
+    0%,100%{
+        transform:rotate(0);
+    }
+
+    25%{
+        transform:rotate(-7deg);
+    }
+
+    75%{
+        transform:rotate(7deg);
+    }
+}
+
+#apology{
+    display:none;
+    margin-top:30px;
+    animation:popup .7s ease;
+}
+
+.sorry-box{
+
+    padding:28px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.1);
+}
+
+.sorry-box h3{
+    color:#ff91ca;
+    margin-bottom:15px;
+}
+
+.progress{
+    height:12px;
+
+    margin:22px 0;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.1);
+}
+
+#progressBar{
+    width:0%;
+    height:100%;
+
+    border-radius:20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff268f,
+            #a855f7
+        );
+
+    transition:2.5s;
+}
+
+/* =========================
+   LITTLE CARDS
+========================= */
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(170px,1fr));
+
+    gap:18px;
+
+    margin-top:30px;
+}
+
+.little-card{
+
+    padding:25px 15px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.045);
+
+    border:1px solid rgba(255,255,255,.09);
+
+    transition:.4s;
+}
+
+.little-card:hover{
+
+    transform:
+        translateY(-10px)
+        rotate(1deg);
+
+    background:rgba(255,255,255,.08);
+
+    box-shadow:
+        0 15px 35px rgba(255,40,160,.15);
+}
+
+.emoji{
+    font-size:42px;
+    margin-bottom:12px;
+}
+
+.little-card h3{
+    color:#ff91ca;
+    margin-bottom:8px;
+}
+
+.little-card p{
+    font-size:14px;
+    line-height:1.5;
+}
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.floating-heart{
+
+    position:fixed;
+
+    bottom:-50px;
+
+    pointer-events:none;
+
+    z-index:50;
+
+    animation:
+        floatUp
+        linear
+        forwards;
+}
+
+@keyframes floatUp{
+
+    from{
+        transform:
+            translateY(0)
+            rotate(0);
+
+        opacity:1;
+    }
+
+    to{
+        transform:
+            translateY(-110vh)
+            rotate(360deg);
+
+        opacity:0;
+    }
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+    padding:35px;
+
+    text-align:center;
+
+    color:#756374;
+
+    font-size:13px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+    nav{
+        gap:14px;
+    }
+
+    nav a{
+        font-size:11px;
+    }
+
+    .card{
+        padding:40px 22px;
+    }
+
+    .card h2{
+        font-size:26px;
+    }
+
+    .card p{
+        font-size:16px;
+    }
+
+    .big-heart{
+        font-size:60px;
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+<!-- BACKGROUND -->
+
+<div id="stars"></div>
+
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+
+
+<!-- NAV -->
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#message">For You</a>
+
+<a href="#angry">Oops 😭</a>
+
+<a href="#little">Little Things</a>
+
+</nav>
+
+
+<!-- =========================
+     HOME
+========================= -->
+
+<section id="home">
+
+<div class="hero">
+
+    <div class="big-heart">
+        ❤️
+    </div>
+
+    <h1>
+        Aditi
+    </h1>
+
+    <div class="hero-sub">
+        Hey baby... this little thing is actually for you 👀
+    </div>
+
+    <div id="typing"></div>
+
+    <div class="scroll">
+        ↓ scroll down baby ↓
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     MESSAGE
+========================= -->
+
+<section id="message">
+
+<div class="card">
+
+    <h2>
+        Okay baby... hear me out 🥺
+    </h2>
+
+    <p>
+
+        I wasn't really planning to make this...
+
+        <br><br>
+
+        But then I thought,
+
+        <br>
+
+        <span class="pink">
+            "why not make something for my baby?" 😂
+        </span>
+
+        <br><br>
+
+        Aditi, honestly...
+
+        <br>
+
+        pata nahi kyun,
+        but tumse baat karne ke baad
+        normal days thode better lagte hain.
+
+        <br><br>
+
+        Aur haan baby...
+
+        <br>
+
+        <span class="pink">
+            zyada smile mat karna,
+            warna compliments aur milenge 😂
+        </span>
+
+        <br><br>
+
+        Bas ek chhoti si baat...
+
+        <br>
+
+        <b>
+            Tum genuinely special ho. ❤️
+        </b>
+
+        <br><br>
+
+        Aur please...
+
+        <br>
+
+        <b>
+            हमेशा ऐसे ही smile करते रहना। 🌸
+        </b>
+
+    </p>
+
+
+    <button onclick="showSurprise()">
+
+        👀 One Little Surprise
+
+    </button>
+
+
+    <div id="surprise">
+
+        <h2>
+            Got you baby 😂❤️
+        </h2>
+
+        <p>
+
+            Okay, that's literally the surprise.
+
+            <br><br>
+
+            But since you clicked...
+
+            <br><br>
+
+            <span class="pink">
+                Aditi, you're genuinely amazing.
+            </span>
+
+            <br><br>
+
+            Bas ab thoda smile kar do. :)
+
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     ANGRY SECTION
+========================= -->
+
+<section id="angry">
+
+<div class="card">
+
+    <div class="angry-emoji" id="angryEmoji">
+        😤
+    </div>
+
+    <h2 id="angryTitle">
+        Uh oh... Baby is angry? 😭
+    </h2>
+
+    <p id="angryText">
+
+        Okay baby...
+
+        <br><br>
+
+        meri galti ho sakti hai 😭
+
+        <br><br>
+
+        Pehle gussa thoda side mein rakho,
+        ek baat bolni hai.
+
+        <br><br>
+
+        <b>
+            I'm genuinely sorry, Aditi. ❤️
+        </b>
+
+    </p>
+
+
+    <button onclick="startApology()">
+
+        🥺 I'm Angry
+
+    </button>
+
+
+    <div id="apology">
+
+        <div class="sorry-box">
+
+            <h3>
+                ⚠️ Baby Anger Detected ⚠️
+            </h3>
+
+            <p id="sorryMessage">
+
+                Preparing apology...
+
+            </p>
+
+
+            <div class="progress">
+
+                <div id="progressBar"></div>
+
+            </div>
+
+
+            <p style="font-size:13px;">
+
+                apology.exe is loading 😂
+
+            </p>
+
+        </div>
+
+
+        <button onclick="makeSmile()">
+
+            😭 Okay, One Last Thing
+
+        </button>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     LITTLE THINGS
+========================= -->
+
+<section id="little">
+
+<div class="card">
+
+    <h2>
+        Little Things About You ✨
+    </h2>
+
+
+    <div class="grid">
+
+
+        <div class="little-card">
+
+            <div class="emoji">
+                🌸
+            </div>
+
+            <h3>
+                Your Smile
+            </h3>
+
+            <p>
+                Honestly... pretty hard to ignore.
+            </p>
+
+        </div>
+
+
+        <div class="little-card">
+
+            <div class="emoji">
+                😂
+            </div>
+
+            <h3>
+                Your Vibe
+            </h3>
+
+            <p>
+                Thodi cute, thodi pagal.
+                Good combination.
+            </p>
+
+        </div>
+
+
+        <div class="little-card">
+
+            <div class="emoji">
+                💬
+            </div>
+
+            <h3>
+                Your Messages
+            </h3>
+
+            <p>
+                Sometimes one message is enough
+                to make the day better.
+            </p>
+
+        </div>
+
+
+        <div class="little-card">
+
+            <div class="emoji">
+                ❤️
+            </div>
+
+            <h3>
+                Just You
+            </h3>
+
+            <p>
+                No complicated reason.
+                Bas tum, baby.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+Made with ❤️,
+a little effort,
+and way too much time 😂
+
+<br><br>
+
+For Aditi — my baby ✨
+
+</footer>
+
+
+<script>
+
+/* =========================
+   STARS
+========================= */
+
+const starContainer =
+    document.getElementById("stars");
+
+for(let i=0;i<120;i++){
+
+    const star =
+        document.createElement("div");
+
+    star.className="star";
+
+    star.style.left =
+        Math.random()*100+"%";
+
+    star.style.top =
+        Math.random()*100+"%";
+
+    star.style.animationDelay =
+        Math.random()*3+"s";
+
+    starContainer.appendChild(star);
+}
+
+
+/* =========================
+   TYPING EFFECT
+========================= */
+
+const messages = [
+
+    "pata nahi kyun... but you're special ❤️",
+
+    "haan baby, ye tumhare liye hai 😂",
+
+    "bas ek chhoti si website... for a certain someone 👀",
+
+    "अच्छा सुनो... smile karna allowed hai :)"
+
+];
+
+let messageIndex=0;
+let letterIndex=0;
+
+function typing(){
+
+    const box =
+        document.getElementById("typing");
+
+    if(
+        letterIndex <
+        messages[messageIndex].length
+    ){
+
+        box.textContent +=
+            messages[messageIndex][letterIndex];
+
+        letterIndex++;
+
+        setTimeout(typing,50);
+
+    }
+
+    else{
+
+        setTimeout(()=>{
+
+            box.textContent="";
+
+            letterIndex=0;
+
+            messageIndex++;
+
+            if(
+                messageIndex >= messages.length
+            ){
+                messageIndex=0;
+            }
+
+            typing();
+
+        },1800);
+    }
+}
+
+typing();
+
+
+/* =========================
+   SURPRISE
+========================= */
+
+function showSurprise(){
+
+    document.getElementById("surprise")
+        .style.display="block";
+
+    for(let i=0;i<40;i++){
+
+        createHeart();
+
+    }
+}
+
+
+/* =========================
+   APOLOGY
+========================= */
+
+function startApology(){
+
+    document.getElementById("apology")
+        .style.display="block";
+
+    setTimeout(()=>{
+
+        document.getElementById("progressBar")
+            .style.width="100%";
+
+    },300);
+
+
+    setTimeout(()=>{
+
+        document.getElementById("sorryMessage")
+            .innerHTML =
+            "Apology successfully loaded 😭❤️"+
+            "<br><br>"+
+            "Baby, gussa hona allowed hai..."+
+            "<br>"+
+            "bas ek chhoti si smile bhi allowed hai na? 🥺";
+
+    },2600);
+
+}
+
+
+/* =========================
+   MAKE HER SMILE
+========================= */
+
+function makeSmile(){
+
+    document.getElementById("angryEmoji")
+        .textContent="🥺❤️";
+
+    document.getElementById("angryTitle")
+        .textContent=
+        "Okay baby... ab thoda smile kar do? ❤️";
+
+
+    document.getElementById("angryText")
+        .innerHTML=
+
+        "Main tumhara gussa force nahi karunga."+
+
+        "<br><br>"+
+
+        "Bas genuinely... sorry. ❤️"+
+
+        "<br><br>"+
+
+        "Aditi, tum important ho."+
+
+        "<br><br>"+
+
+        "Aur haan..."+
+        "<br>"+
+
+        "<b>ab ek chhoti si smile toh banti hai 😂🌸</b>";
+
+
+    for(let i=0;i<80;i++){
+
+        createHeart();
+
+    }
+
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+function createHeart(){
+
+    const heart =
+        document.createElement("div");
+
+    heart.className="floating-heart";
+
+
+    const emojis=[
+
+        "❤️",
+        "💗",
+        "💖",
+        "💕",
+        "✨",
+        "🌸",
+        "💫"
+
+    ];
+
+
+    heart.textContent =
+        emojis[
+            Math.floor(
+                Math.random()*emojis.length
+            )
+        ];
+
+
+    heart.style.left =
+        Math.random()*100+"vw";
+
+
+    heart.style.fontSize =
+        (15+Math.random()*30)+"px";
+
+
+    heart.style.animationDuration =
+        (3+Math.random()*5)+"s";
+
+
+    document.body.appendChild(heart);
+
+
+    setTimeout(()=>{
+
+        heart.remove();
+
+    },8000);
+
+}
+
+
+/* =========================
+   BACKGROUND HEARTS
+========================= */
+
+setInterval(()=>{
+
+    createHeart();
+
+},1500);
+
+</script>
+
+</body>
+</html>
